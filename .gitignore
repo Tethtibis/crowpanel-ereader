@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pio/
+build/
+dist/
+*.deb
+ref_elecrow/
+.DS_Store
